@@ -1,0 +1,17 @@
+# Web Framework & Server
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+
+# Vector Store & Local Embeddings
+chromadb
+sentence-transformers
+
+# Evaluation & Visualization
+pandas
+numpy
+matplotlib
+nltk
+rouge-score
