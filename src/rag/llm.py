@@ -45,7 +45,8 @@ class GroqLLM:
         )
         if response.status_code == 429:
             raise RuntimeError(f"429 rate limit exceeded: {response.text}")
-        response.raise_for_status()
+        if not response.ok:
+            raise RuntimeError(f"Groq API error {response.status_code}: {response.text}")
         data = response.json()
         return data["choices"][0]["message"]["content"]
 

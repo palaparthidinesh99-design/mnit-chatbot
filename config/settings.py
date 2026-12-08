@@ -33,7 +33,7 @@ WEB_STATIC_DIR = os.path.join(BASE_DIR, "src", "web", "static")
 
 # Model Configuration
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
-LLM_MODEL = "llama-3.3-70b-versatile"
+LLM_MODEL = os.getenv("LLM_MODEL", "qwen/qwen3.8-27b")
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 200
 TOP_K_RETRIEVAL = 5
